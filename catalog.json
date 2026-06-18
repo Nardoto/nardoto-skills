@@ -380,6 +380,21 @@
         "voz"
       ],
       "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/writing-style-skill.zip"
+    },
+    {
+      "id": "publicar-skill",
+      "name": "Publicar Skill",
+      "version": "1.0.0",
+      "description": "Guia para criar, preparar e publicar uma skill na loja do Studio, com boas praticas e seguranca.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Comunidade",
+      "tags": [
+        "skills",
+        "publicar",
+        "comunidade"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/publicar-skill.zip"
     }
   ]
 }
