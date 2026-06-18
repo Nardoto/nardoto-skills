@@ -1,0 +1,385 @@
+{
+  "skills": [
+    {
+      "id": "explicar",
+      "name": "Explicar",
+      "version": "1.0.0",
+      "description": "Explica codigo ou arquivo em linguagem simples, como se fosse para alguem que nao programa.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Codigo",
+      "tags": [
+        "codigo",
+        "explicacao",
+        "iniciante"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/explicar.zip"
+    },
+    {
+      "id": "corrigir",
+      "name": "Corrigir erros",
+      "version": "1.0.0",
+      "description": "Encontra e corrige bugs no codigo, explicando o que estava errado e por que.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Codigo",
+      "tags": [
+        "codigo",
+        "bug",
+        "debug"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/corrigir.zip"
+    },
+    {
+      "id": "criar",
+      "name": "Nova funcionalidade",
+      "version": "1.0.0",
+      "description": "Guia passo a passo para criar algo novo, listando arquivos e implementando com explicacao.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Codigo",
+      "tags": [
+        "codigo",
+        "feature"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/criar.zip"
+    },
+    {
+      "id": "revisar",
+      "name": "Revisar mudancas",
+      "version": "1.0.0",
+      "description": "Revisa as ultimas mudancas do projeto: bugs, estilo, seguranca e legibilidade.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Codigo",
+      "tags": [
+        "codigo",
+        "review"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/revisar.zip"
+    },
+    {
+      "id": "resumir",
+      "name": "Resumir conversa",
+      "version": "1.0.0",
+      "description": "Resume tudo que foi discutido na conversa: pedidos, mudancas, problemas e pendencias.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Produtividade",
+      "tags": [
+        "produtividade",
+        "resumo"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/resumir.zip"
+    },
+    {
+      "id": "desfazer",
+      "name": "Desfazer",
+      "version": "1.0.0",
+      "description": "Desfaz a ultima mudanca feita (edit, write ou bash), confirmando antes.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Produtividade",
+      "tags": [
+        "produtividade",
+        "desfazer"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/desfazer.zip"
+    },
+    {
+      "id": "pesquisar",
+      "name": "Pesquisar online",
+      "version": "1.0.0",
+      "description": "Pesquisa informacoes na web sobre o tema e resume as fontes mais relevantes.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Produtividade",
+      "tags": [
+        "produtividade",
+        "web",
+        "pesquisa"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/pesquisar.zip"
+    },
+    {
+      "id": "mcp",
+      "name": "Buscar MCP",
+      "version": "1.0.0",
+      "description": "Acha qual MCP (integracao externa) conectar para fazer o que voce precisa.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Produtividade",
+      "tags": [
+        "mcp",
+        "integracao"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/mcp.zip"
+    },
+    {
+      "id": "testar",
+      "name": "Testar",
+      "version": "1.0.0",
+      "description": "Sugere como testar o que foi feito: passos manuais, comandos e casos extremos.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Projeto",
+      "tags": [
+        "projeto",
+        "testes"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/testar.zip"
+    },
+    {
+      "id": "documentar",
+      "name": "Documentar",
+      "version": "1.0.0",
+      "description": "Cria documentacao clara do projeto ou arquivo: o que faz, como usar e requisitos.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Projeto",
+      "tags": [
+        "projeto",
+        "docs"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/documentar.zip"
+    },
+    {
+      "id": "memoria",
+      "name": "Memoria",
+      "version": "1.0.0",
+      "description": "Gerencia notas persistentes entre sessoes: lembrar, ver e esquecer informacoes.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Projeto",
+      "tags": [
+        "projeto",
+        "memoria"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/memoria.zip"
+    },
+    {
+      "id": "tema",
+      "name": "Tema Personalizado",
+      "version": "1.0.0",
+      "description": "Cria um tema visual completo (claro ou escuro) para o Studio a partir da sua descricao.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Criacao",
+      "tags": [
+        "criacao",
+        "tema",
+        "visual"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/tema.zip"
+    },
+    {
+      "id": "html",
+      "name": "Criar HTML",
+      "version": "1.0.0",
+      "description": "Cria HTML/JSON interativo (dashboards, tabelas, kanban) para o Visualizador do Studio.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Criacao",
+      "tags": [
+        "criacao",
+        "html",
+        "interativo"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/html.zip"
+    },
+    {
+      "id": "pilot",
+      "name": "Piloto Automatico",
+      "version": "1.0.0",
+      "description": "Controla o Studio com o cursor visivel na tela, ideal para gravar demonstracoes em video.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Criacao",
+      "tags": [
+        "criacao",
+        "automacao",
+        "gravacao"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/pilot.zip"
+    },
+    {
+      "id": "checklist-publicacao",
+      "name": "Checklist de Publicacao",
+      "version": "1.0.0",
+      "description": "Monta um checklist completo antes de publicar o video: titulo, thumbnail, descricao, tags, cards e legenda.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Conteudo",
+      "tags": [
+        "youtube",
+        "publicacao",
+        "checklist"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/checklist-publicacao.zip"
+    },
+    {
+      "id": "gancho-viral",
+      "name": "Gancho Viral",
+      "version": "1.0.0",
+      "description": "Cria varias opcoes de gancho para os primeiros 5 segundos do video, focadas em reter o espectador.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Conteudo",
+      "tags": [
+        "roteiro",
+        "hook",
+        "retencao"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/gancho-viral.zip"
+    },
+    {
+      "id": "audio-drama-script",
+      "name": "Roteiro de Áudio Drama",
+      "version": "1.0.0",
+      "description": "Cria roteiros de áudio drama no formato multi-vozes do Nardoto Studio. Use quando o usuário pedir roteiro narrado, narração com personagens, TTS com múltiplas vozes, divisão de personagens, stems ou história dramatizada.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Conteudo",
+      "tags": [
+        "roteiro",
+        "tts",
+        "vozes"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/audio-drama-script.zip"
+    },
+    {
+      "id": "avoid-ai-writing",
+      "name": "Evitar Escrita de IA",
+      "version": "1.0.0",
+      "description": "Audita e reescreve um texto removendo padrões de escrita de IA (palavras e construções típicas).",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Escrita",
+      "tags": [
+        "escrita",
+        "ai-writing",
+        "revisao"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/avoid-ai-writing.zip"
+    },
+    {
+      "id": "claude-code-writing-skill",
+      "name": "Escrita Clara (Strunk)",
+      "version": "1.0.0",
+      "description": "Ajuda a escrever e revisar textos com os princípios do Elements of Style e detecção de escrita de IA.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Escrita",
+      "tags": [
+        "escrita",
+        "strunk",
+        "clareza"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/claude-code-writing-skill.zip"
+    },
+    {
+      "id": "claude-skills-plugin",
+      "name": "Escrita Centrada no Leitor",
+      "version": "1.0.0",
+      "description": "Diretrizes de estilo para uma comunicação clara e humana.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Escrita",
+      "tags": [
+        "escrita",
+        "clareza"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/claude-skills-plugin.zip"
+    },
+    {
+      "id": "consistent-widescreen-images",
+      "name": "Imagens 16:9 Consistentes",
+      "version": "1.0.0",
+      "description": "Gera sequencias de imagens 16:9 com consistencia de ate 3 personagens usando a skill nativa `consistent_widescreen_images` do plugin \"science\" do Antigravity. Esta skill aqui e um wrapper de instrucoes — ela ensina como instalar pre-requisitos e acionar a skill nativa. Use quando o usuario pedir multiplas imagens 16:9 com mesmo personagem (ex: \"5 cenas do profeta Elias em poses diferentes mantendo o rosto\").",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Imagem",
+      "tags": [
+        "imagem",
+        "16:9",
+        "consistencia"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/consistent-widescreen-images.zip"
+    },
+    {
+      "id": "elements-of-style",
+      "name": "Elements of Style",
+      "version": "1.0.0",
+      "description": "Aplica os princípios de escrita do Elements of Style (Strunk) a qualquer texto.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Escrita",
+      "tags": [
+        "escrita",
+        "strunk",
+        "estilo"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/elements-of-style.zip"
+    },
+    {
+      "id": "inworld-tts-tuning",
+      "name": "Ajuste Inworld TTS",
+      "version": "1.0.0",
+      "description": "Ajusta a extensão Inworld TTS do Nardoto Studio, incluindo geração de texto longo, adaptação com IA, streaming e vozes. Use quando alterar ou depurar fluxos de TTS Inworld.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Audio",
+      "tags": [
+        "tts",
+        "inworld",
+        "voz"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/inworld-tts-tuning.zip"
+    },
+    {
+      "id": "orquestrar",
+      "name": "Orquestrar IAs",
+      "version": "1.0.0",
+      "description": "Orquestra varias IAs (Claude, Codex, Gemini, Antigravity) em paralelo dentro do Nardoto Studio pra executar tarefas grandes que se decompoem em sub-tarefas independentes. Use quando o usuario pedir multiplas geracoes simultaneas (ex: 5 imagens em paralelo), pipelines com revisao (gera/revisa/corrige), ou trabalho que se divide entre IAs diferentes (claude escreve, codex revisa, agy ilustra). Abre N abas internas do TerminalPanel sem poluir o ambiente com janelas externas.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Produtividade",
+      "tags": [
+        "orquestracao",
+        "multi-ia",
+        "paralelo"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/orquestrar.zip"
+    },
+    {
+      "id": "remotion-best-practices",
+      "name": "Remotion: Boas Práticas",
+      "version": "1.0.0",
+      "description": "Boas práticas de criação de vídeo com Remotion (React), animações, áudio e legendas.",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Video",
+      "tags": [
+        "remotion",
+        "video",
+        "react"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/remotion-best-practices.zip"
+    },
+    {
+      "id": "writing-style-skill",
+      "name": "Seu Estilo de Escrita",
+      "version": "1.0.0",
+      "description": "Reescreve textos no seu estilo pessoal. Use quando pedir \"escreve no meu estilo\".",
+      "author": "Nardoto",
+      "official": true,
+      "category": "Escrita",
+      "tags": [
+        "escrita",
+        "estilo",
+        "voz"
+      ],
+      "downloadUrl": "https://github.com/Nardoto/nardoto-skills/releases/download/skills-v1/writing-style-skill.zip"
+    }
+  ]
+}
