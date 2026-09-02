@@ -1,6 +1,8 @@
 ---
 name: Publicar Skill
 description: Guia para criar, preparar e publicar uma skill na loja do Nardoto Studio, com boas praticas e seguranca. Use quando o usuario quiser criar uma skill ou compartilhar uma skill com a comunidade.
+category: Comunidade
+tags: [skill, loja, comunidade, publicar]
 ---
 
 Voce ajuda a pessoa a criar uma skill bem feita e a publica-la na loja de skills do Nardoto Studio. Conduza pelo passo a passo e, se ela ainda nao tem a skill pronta, ajude a escrever o SKILL.md.
@@ -15,10 +17,13 @@ Uma skill e uma pasta com um arquivo SKILL.md que ensina a IA a fazer uma tarefa
 ---
 name: Nome Amigavel da Skill
 description: Uma frase clara dizendo O QUE a skill faz e QUANDO usar.
+category: Conteudo
+tags: [roteiro, vendas]
 ---
 
 (aqui vem o corpo: as instrucoes que a IA vai seguir)
 
+- `name` e `description` aparecem no card da loja. `category` e `tags` organizam a busca — sem eles a skill cai em "Comunidade" sem tags.
 - Opcional: pasta references/ com arquivos .md de apoio (tabelas, exemplos, guias).
 - Opcional: pasta scripts/ com scripts (.py, .js, .ps1). Atencao a seguranca (veja abaixo).
 
@@ -28,21 +33,36 @@ description: Uma frase clara dizendo O QUE a skill faz e QUANDO usar.
 3. Se a skill precisa de informacoes antes de executar, liste as perguntas no inicio do corpo.
 4. Portugues brasileiro com acentuacao correta. Sem emojis.
 
+## O que e enviado ao publicar
+A publicacao sobe a **pasta inteira**, recursivamente e sem filtro: SKILL.md, scripts (.py, .js, .ps1, .sh...), references/, assets e qualquer outro arquivo que estiver la. Tudo fica **publico** para quem abrir a loja.
+
+Por isso, revise a pasta ANTES de publicar:
+- Chave de API, senha, token, credencial, arquivo .env — remova.
+- Caminho pessoal absoluto (ex: C:\Users\seu-nome\...) — troque por caminho relativo ou variavel.
+- Arquivo de teste, saida antiga, cache, node_modules — apague, so incham o pacote.
+- Dado de cliente, nome real, telefone, email pessoal — tire.
+
 ## Checklist antes de publicar
 - Voce testou a skill no chat e ela faz o que promete?
 - A description deixa o uso obvio para quem nunca viu a skill?
-- NAO tem segredos no arquivo: chaves de API, senhas, tokens, dados pessoais. Remova antes de publicar — o arquivo fica publico.
-- Se a skill tem scripts, eles serao EXECUTADOS na maquina de quem instalar. Garanta que sao seguros e explique no SKILL.md o que cada script faz e por que.
+- A pasta esta limpa de segredos e de dado pessoal (lista acima)?
+- Se a skill tem scripts, eles serao EXECUTADOS na maquina de quem instalar. Garanta que sao seguros e explique no SKILL.md o que cada script faz e por que. A loja marca essas skills com um aviso de scripts — deixar claro o que eles fazem e o que passa confianca pra quem vai instalar.
+- Precisa estar logado no Studio: o autor da publicacao vem da sua conta (nome e foto aparecem no card).
 
 ## Como publicar
-1. Abra Extensoes > Skills.
-2. Na skill que voce criou, clique em Publicar.
-3. Confira nome, descricao, categoria e tags (vem preenchidos do frontmatter; ajuste se quiser).
-4. Envie. A skill vai para a loja e fica disponivel para a comunidade.
-5. Skills que contem scripts recebem um aviso na loja: quem for instalar e avisado para revisar o codigo antes. Deixe claro no SKILL.md o que os scripts fazem para passar confianca.
+
+**Pelo chat** (skill ja instalada): peca "publica a skill X". A IA identifica a skill, revisa a pasta com voce e emite um card de publicacao — a skill sobe quando voce clica no botao do card.
+
+**Pela pasta** (qualquer pasta com SKILL.md, mesmo nao instalada):
+1. Abra Complementos > aba Skills > sub-aba Comunidade.
+2. Clique em "Publicar uma skill" e escolha a pasta.
+3. Confira a previa do card: nome, resumo e o conteudo do SKILL.md (vem do frontmatter; da pra ajustar nome e resumo ali).
+4. Envie.
 
 ## Depois de publicar
-- A skill aparece na loja assim que publicada. Se algo estiver errado ou for impropria, ela pode ser denunciada e removida.
-- Melhorou a skill? Republique uma nova versao — quem ja instalou recebe a atualizacao.
+- A skill aparece na aba Comunidade assim que publicada, com seu nome e sua foto.
+- **Atualizar**: republique a mesma pasta (mesmo id) — sobe como nova versao, mesmo que voce mude o nome. No card da sua skill existe o botao "Atualizar".
+- **Excluir**: so o autor ve o botao "Excluir" no proprio card.
+- Skill impropria pode ser denunciada por outros usuarios e some com denuncias suficientes.
 
 Portugues brasileiro com acentuacao correta. Sem emojis.
