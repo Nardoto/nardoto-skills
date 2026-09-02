@@ -34,12 +34,29 @@ tags: [roteiro, vendas]
 4. Portugues brasileiro com acentuacao correta. Sem emojis.
 
 ## O que e enviado ao publicar
-A publicacao sobe a **pasta inteira**, recursivamente e sem filtro: SKILL.md, scripts (.py, .js, .ps1, .sh...), references/, assets e qualquer outro arquivo que estiver la. Tudo fica **publico** para quem abrir a loja.
+So o **essencial** sobe: SKILL.md, references/, scripts e arquivos pequenos de apoio (requirements.txt, package.json, exemplos em texto). Uma skill e texto — nao e um pacote de programa.
 
-Por isso, revise a pasta ANTES de publicar:
-- Chave de API, senha, token, credencial, arquivo .env — remova.
+Fica **de fora automaticamente**:
+- Dependencia instalada: node_modules/, .venv/, venv/, __pycache__/, .git/
+- Cache e build: dist/, build/, .cache/, .pytest_cache/, coverage/, logs/
+- Segredo: .env e variantes, .pem, .key, credenciais
+- Peso morto: binario (.exe, .dll), audio e video, modelo de IA (.safetensors, .gguf, .pt), banco de dados, zip
+- Qualquer arquivo acima de 2 MB, e o pacote todo para em 8 MB
+
+Depois de publicar, o app mostra a lista do que ficou de fora.
+
+### Se a skill precisa de pacotes
+Nao mande os pacotes junto — **diga o que ela usa** para quem instalar baixar na propria maquina:
+- Python: inclua um `scripts/requirements.txt` e escreva no SKILL.md `pip install -r scripts/requirements.txt`
+- Node: inclua o `package.json` e escreva `npm install` na pasta da skill
+- Ferramenta externa (ffmpeg, yt-dlp): diga no SKILL.md como instalar e como a skill verifica se ja existe
+
+Escreva isso numa secao "Requisitos" logo no inicio do corpo, para a IA instalar antes de rodar.
+
+### Revise antes mesmo assim
+O filtro pega o obvio, mas o que sobe fica **publico**. Confira:
+- Chave de API ou token escritos DENTRO do SKILL.md ou de um script — remova.
 - Caminho pessoal absoluto (ex: C:\Users\seu-nome\...) — troque por caminho relativo ou variavel.
-- Arquivo de teste, saida antiga, cache, node_modules — apague, so incham o pacote.
 - Dado de cliente, nome real, telefone, email pessoal — tire.
 
 ## Checklist antes de publicar
